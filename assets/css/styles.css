@@ -1,0 +1,451 @@
+/* ============================================
+   ANNIE STUDIO - STYLESHEET
+   Salon de Belleza Premium - Arequipa
+   ============================================ */
+
+/* --------------------------------------------
+   VARIABLES CSS
+   -------------------------------------------- */
+:root {
+    --annie-black: #010101;
+    --annie-dark: #111111;
+    --annie-purple: #71165B;
+    --annie-purple-dark: #540842;
+    --whatsapp-green: #25D366;
+    --whatsapp-dark: #128C7E;
+}
+
+/* --------------------------------------------
+   BASE & RESET
+   -------------------------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: var(--annie-black);
+    color: white;
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* --------------------------------------------
+   TIPOGRAFÍA
+   -------------------------------------------- */
+.font-italiana {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    letter-spacing: 0.05em;
+}
+
+/* --------------------------------------------
+   BOTONES - SISTEMA COMPLETO
+   -------------------------------------------- */
+
+/* Botón primario púrpura */
+.btn-primary {
+    background-color: var(--annie-purple);
+    color: white;
+    transition: all 0.3s ease;
+    height: 48px;
+    width: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.btn-primary:hover {
+    background-color: var(--annie-purple-dark);
+    box-shadow: 0 4px 20px rgba(113, 22, 91, 0.6), 0 0 40px rgba(113, 22, 91, 0.3);
+}
+
+/* Botón outline */
+.btn-outline {
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    transition: all 0.3s ease;
+    height: 48px;
+    width: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.btn-outline:hover {
+    background-color: var(--annie-purple);
+    border-color: var(--annie-purple);
+    color: white;
+    box-shadow: 0 4px 20px rgba(113, 22, 91, 0.6);
+}
+
+/* Botones servicios */
+.btn-service {
+    background-color: var(--annie-purple);
+    color: white;
+    transition: all 0.3s ease;
+    height: 48px;
+    padding: 0 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.btn-service:hover {
+    background-color: var(--annie-purple-dark);
+    box-shadow: 0 4px 20px rgba(113, 22, 91, 0.4);
+}
+
+.btn-service-outline {
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    transition: all 0.3s ease;
+    height: 48px;
+    padding: 0 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.btn-service-outline:hover {
+    background-color: var(--annie-purple);
+    border-color: var(--annie-purple);
+    color: white;
+}
+
+/* Botones producto */
+.btn-product {
+    background-color: var(--annie-purple);
+    color: white;
+    transition: all 0.3s ease;
+    height: 56px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.btn-product:hover {
+    background-color: var(--annie-purple-dark);
+    box-shadow: 0 4px 20px rgba(113, 22, 91, 0.6), 0 0 40px rgba(113, 22, 91, 0.3);
+}
+
+.btn-product-outline {
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    transition: all 0.3s ease;
+    height: 56px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.btn-product-outline:hover {
+    background-color: var(--annie-purple);
+    border-color: var(--annie-purple);
+    color: white;
+    box-shadow: 0 4px 20px rgba(113, 22, 91, 0.6);
+}
+
+/* Botón WhatsApp */
+.btn-whatsapp {
+    background-color: var(--whatsapp-green);
+    color: white;
+    transition: all 0.3s ease;
+    height: 48px;
+    padding: 0 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border: none;
+    gap: 8px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.btn-whatsapp:hover {
+    background-color: var(--whatsapp-dark);
+    box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+}
+
+/* Botón footer - WhatsApp style */
+.btn-footer {
+    background-color: var(--whatsapp-green);
+    color: white;
+    transition: all 0.3s ease;
+    height: 56px;
+    padding: 0 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border: none;
+    gap: 8px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.btn-footer:hover {
+    background-color: var(--whatsapp-dark);
+    box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+}
+
+/* --------------------------------------------
+   COMPONENTES UI
+   -------------------------------------------- */
+
+/* Línea decorativa */
+.line-decor {
+    width: 30px;
+    height: 1px;
+    background-color: #6B7280;
+    display: inline-block;
+    margin-right: 12px;
+    vertical-align: middle;
+}
+
+/* Redes sociales verticales */
+.social-icon {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    transform: rotate(180deg);
+    transition: all 0.3s ease;
+    color: #6B7280;
+}
+
+.social-icon:hover {
+    color: var(--annie-purple);
+}
+
+/* Items de servicio */
+.service-item {
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    transition: all 0.3s ease;
+}
+
+.service-item:last-child {
+    border-bottom: none;
+}
+
+/* Navbar scrolled */
+.navbar-scrolled {
+    background-color: rgba(17, 17, 17, 0.95) !important;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+/* Modal overlay */
+.modal-overlay {
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(4px);
+}
+
+/* --------------------------------------------
+   RESPONSIVE DESIGN
+   -------------------------------------------- */
+
+/* Hero text responsive */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: clamp(40px, 12vw, 80px) !important;
+        white-space: normal !important;
+        line-height: 1.1 !important;
+    }
+    
+    .hero-description {
+        font-size: 18px !important;
+        max-width: 100% !important;
+    }
+    
+    .hero-content {
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+    }
+    
+    .social-vertical {
+        display: none !important;
+    }
+}
+
+@media (max-width: 1024px) and (min-width: 769px) {
+    .hero-title {
+        font-size: 80px !important;
+    }
+}
+
+/* Services grid responsive */
+@media (max-width: 1024px) {
+    .services-grid {
+        grid-template-columns: 1fr !important;
+    }
+    
+    .services-image-col {
+        order: -1;
+        min-height: 300px !important;
+        margin-bottom: 2rem;
+    }
+    
+    .services-content-col {
+        border-left: none !important;
+        padding-left: 0 !important;
+    }
+}
+
+/* Artists carousel responsive */
+@media (max-width: 768px) {
+    .artist-card {
+        height: 400px !important;
+    }
+    
+    .carousel-btn {
+        transform: translateY(-50%) scale(0.8) !important;
+    }
+}
+
+/* Reviews carousel responsive */
+@media (max-width: 768px) {
+    .review-card {
+        height: 400px !important;
+    }
+}
+
+/* Product section responsive */
+@media (max-width: 768px) {
+    .product-card {
+        max-width: 100% !important;
+        margin: 0 1rem !important;
+    }
+}
+
+/* Footer responsive */
+@media (max-width: 1024px) {
+    .footer-grid {
+        grid-template-columns: 1fr !important;
+    }
+    
+    .footer-map-col,
+    .footer-image-col {
+        min-height: 300px !important;
+    }
+}
+
+@media (max-width: 640px) {
+    .footer-bottom {
+        flex-direction: column !important;
+        text-align: center !important;
+        gap: 1.5rem !important;
+    }
+    
+    .footer-nav {
+        flex-direction: column !important;
+        gap: 1rem !important;
+    }
+}
+
+/* Navigation mobile */
+@media (max-width: 768px) {
+    .nav-desktop {
+        display: none !important;
+    }
+    
+    .nav-mobile {
+        display: flex !important;
+    }
+    
+    .header-container {
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+    }
+}
+
+@media (min-width: 769px) {
+    .nav-mobile {
+        display: none !important;
+    }
+}
+
+/* --------------------------------------------
+   UTILIDADES & ACCESIBILIDAD
+   -------------------------------------------- */
+
+/* Reduce motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Touch-friendly improvements */
+@media (hover: none) {
+    .btn-primary:hover,
+    .btn-outline:hover,
+    .btn-service:hover,
+    .btn-service-outline:hover,
+    .btn-product:hover,
+    .btn-product-outline:hover,
+    .btn-whatsapp:hover,
+    .btn-footer:hover {
+        transform: scale(0.98);
+    }
+}
+
+/* Focus visible for accessibility */
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--annie-purple);
+    outline-offset: 2px;
+}
+
+/* Utilidad para ocultar elementos de Alpine */
+[x-cloak] { 
+    display: none !important; 
+}

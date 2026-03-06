@@ -1,0 +1,50 @@
+
+---
+
+## 📄 ARCHIVO 6: .gitignore
+
+```gitignore
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores de código
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependencias (si se agregan en el futuro)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Archivos temporales
+*.tmp
+*.temp
+.cache/
+.temp/
+
+# No ignorar assets/imágenes (son necesarias para producción)
+# Pero sí ignorar archivos de diseño fuente
+*.psd
+*.ai
+*.sketch
+*.fig
+*.xd
+
+# Archivos de backup
+*.bak
+*.backup
+
+# Otros
+.env
+.env.local
